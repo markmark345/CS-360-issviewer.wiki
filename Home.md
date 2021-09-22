@@ -64,9 +64,19 @@ nohup redis-server &
 
 ติดตั้ง npm
 
-npm install
+sudo npm install
+
+เนื่องจากใช้ในเวอร์ชั่นเก่า แล้วติด error เรื่องเวอร์ชั่น ของ node
+
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.34.0/install.sh | bash
+
+![](https://cdn.discordapp.com/attachments/877065394970591294/890261972036231198/unknown.png)
+
+nvm install node
 
 npm run build
+
+![](https://cdn.discordapp.com/attachments/877065394970591294/890261449585328129/unknown.png)
 
 **เปิด server**
 
