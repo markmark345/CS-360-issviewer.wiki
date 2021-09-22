@@ -15,7 +15,7 @@ vi app.js
 
 -sudo pip3 install ephem
 
-ลง redis server
+**ลง redis server**
 >การติดตั้ง redis server
 >
 >ติดตั้ง gcc compiler
