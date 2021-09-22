@@ -82,6 +82,8 @@ npm run build
 
 sudo nohup node app.js &
 
+![](https://media.discordapp.net/attachments/877065394970591294/890227165378002984/unknown.png?width=1246&height=701)
+
 ***
 
 
