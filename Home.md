@@ -52,6 +52,8 @@ vi app.js
 >
 >sudo yum install -y tcl
 >
+>![](https://cdn.discordapp.com/attachments/877065394970591294/890253441945972837/unknown.png)
+>
 >sudo cp src/redis-server /usr/local/bin/
 >
 >sudo cp src/redis-cli /usr/local/bin/
