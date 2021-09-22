@@ -2,8 +2,10 @@
 
 ssh ec2 ของ ec2 ตัวเอง
 
-clone project ตัวเอง 
-git clone project https://github.com/markmark345/CS_360_issviewer.git
+clone project ตัวเอง  
+   git clone project https://github.com/markmark345/CS_360_issviewer.git
+
+![](https://cdn.discordapp.com/attachments/877065394970591294/890248638964572171/unknown.png)
 
 
 ปรับ port ใน app.js เป็น port "80"
@@ -14,6 +16,8 @@ vi app.js
 อิมพอร์ต "ephem" module ของ python
 
 -sudo pip3 install ephem
+
+![](https://cdn.discordapp.com/attachments/877065394970591294/890249500776595486/unknown.png)
 
 **ลง redis server**
 >การติดตั้ง redis server
