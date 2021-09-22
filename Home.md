@@ -64,7 +64,7 @@ nohup redis-server &
 
 ติดตั้ง npm
 
-sudo npm install
+npm install
 
 npm run build
 
