@@ -24,11 +24,17 @@ vi app.js
 >
 >ติดตั้ง gcc compiler
 >
+>![](https://cdn.discordapp.com/attachments/877065394970591294/890250074242834493/unknown.png)
+>
 >sudo yum -y install gcc make 
 >
 >cd /usr/local/src 
 >
+>![](https://cdn.discordapp.com/attachments/877065394970591294/890250619636572170/unknown.png)
+>
 >sudo wget http://download.redis.io/redis-stable.tar.gz
+>
+>![](https://cdn.discordapp.com/attachments/877065394970591294/890250935073390602/unknown.png)
 >
 >sudo tar xvzf redis-stable.tar.gz
 >
@@ -41,6 +47,8 @@ vi app.js
 >sudo make distclean
 >
 >sudo make
+>
+>![](https://cdn.discordapp.com/attachments/877065394970591294/890253128325271612/unknown.png)
 >
 >sudo yum install -y tcl
 >
