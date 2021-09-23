@@ -3,7 +3,7 @@
 ssh ec2 ของ ec2 ตัวเอง
 
 clone project ตัวเอง  
-   git clone project https://github.com/markmark345/CS_360_issviewer.git
+   `git clone project https://github.com/markmark345/CS_360_issviewer.git`
 
 ![](https://cdn.discordapp.com/attachments/877065394970591294/890248638964572171/unknown.png)
 
@@ -15,7 +15,7 @@ vi app.js
 ```
 อิมพอร์ต "ephem" module ของ python
 
--sudo pip3 install ephem
+-`sudo pip3 install ephem`
 
 ![](https://cdn.discordapp.com/attachments/877065394970591294/890249500776595486/unknown.png)
 
@@ -60,27 +60,27 @@ vi app.js
 
 ทำการรัน redis server
 
-nohup redis-server &
+`nohup redis-server &`
 
 ติดตั้ง npm
 
-sudo npm install
+`sudo npm install`
 
 เนื่องจากใช้ในเวอร์ชั่นเก่า แล้วติด error เรื่องเวอร์ชั่น ของ node
 
-curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.34.0/install.sh | bash
+`curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.34.0/install.sh | bash`
 
 ![](https://cdn.discordapp.com/attachments/877065394970591294/890261972036231198/unknown.png)
 
-nvm install node
+`nvm install node`
 
-npm run build
+`npm run build`
 
 ![](https://cdn.discordapp.com/attachments/877065394970591294/890261449585328129/unknown.png)
 
 **เปิด server**
 
-sudo nohup node app.js &
+`sudo nohup node app.js &`
 
 ![](https://media.discordapp.net/attachments/877065394970591294/890227165378002984/unknown.png?width=1246&height=701)
 
