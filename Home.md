@@ -10,9 +10,9 @@ clone project ตัวเอง
 
 ปรับ port ใน app.js เป็น port "80"
 cd CS_360_issviewer
-
+```
 vi app.js
-
+```
 อิมพอร์ต "ephem" module ของ python
 
 -sudo pip3 install ephem
