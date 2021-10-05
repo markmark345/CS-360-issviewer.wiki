@@ -3,7 +3,7 @@
 ssh ec2 ของ ec2 ตัวเอง
 
 clone project ตัวเอง  
-   `git clone project https://github.com/markmark345/CS_360_issviewer.git`
+   `git clone https://github.com/markmark345/CS_360_issviewer.git`
 
 ![](https://cdn.discordapp.com/attachments/877065394970591294/890248638964572171/unknown.png)
 
