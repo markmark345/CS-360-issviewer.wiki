@@ -8,14 +8,26 @@ clone project ตัวเอง
 ![](https://cdn.discordapp.com/attachments/877065394970591294/890248638964572171/unknown.png)
 
 
-ปรับ port ใน app.js เป็น port "80"
+ปรับ port ใน app.js เป็น port "80" เพราะว่าโดนบังคับ
 cd CS_360_issviewer
 ```
 vi app.js
 ```
+
+ทำการลง Node version 14
+
+`curl -sL https://rpm.nodesource.com/setup_14.x | sudo bash -`
+
+`sudo yum install -y nodejs`
+
+`sudo yum -y install gcc-c++ make`
+
+`curl -sL https://dl.yarnpkg.com/rpm/yarn.repo | sudo tee /etc/yum.repos.d/yarn.repo`
+`sudo yum -y install yarn`
+
 อิมพอร์ต "ephem" module ของ python
 
--`sudo pip3 install ephem`
+`sudo pip3 install ephem`
 
 ![](https://cdn.discordapp.com/attachments/877065394970591294/890249500776595486/unknown.png)
 
