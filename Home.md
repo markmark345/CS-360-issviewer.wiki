@@ -97,6 +97,18 @@ vi app.js
 ![](https://media.discordapp.net/attachments/877065394970591294/890227165378002984/unknown.png?width=1246&height=701)
 
 ***
+### Config ค่าในตัว EC2
+ต้องทำการ Config ในส่วนของ Security groups เพื่อทำการกำหนด Inbound rules
+
+กำหนด TCP Port ที่สามารถ access เข้ามาในเครื่อง EC2 จาก Public IP ได้ ซึ่งจะต้องตั้งค่าตาม Port ที่กำหนดไว้
+
+ในโปรเจคนี้ Port ของส่วนต่างๆ มีค่าดังนี้
+
+![](https://media.discordapp.net/attachments/788061093494259792/921352420402016306/unknown.png?width=1437&height=193)
+
+กำหนด source เป็น 0.0.0.0/0 หมายความว่าสามารถเข้าถึงได้จากทุกที
+***
+
 
 
 
